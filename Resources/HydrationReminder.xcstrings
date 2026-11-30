@@ -33,6 +33,96 @@
             "state" : "translated",
             "value" : "%1$lld 小時"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld 時間"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld시간"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld heures"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Std"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld hora"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld ora"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld horas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld hr"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$ll ساعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld saat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld uur"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld godz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld giờ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld ชม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld jam"
+          }
         }
       }
     },
@@ -68,6 +158,96 @@
             "state" : "translated",
             "value" : "%1$lld 分鐘"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld 分"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$ll분"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld mínimo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld мин."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$ll دقيقة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$ll dk."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld phút"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld ขั้นต่ำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld mnt"
+          }
         }
       }
     },
@@ -102,6 +282,96 @@
             "state" : "translated",
             "value" : "新增自訂補水提醒時長。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムの水分補給リマインダー間隔を追加します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞춤 수분 섭취 알림 간격을 추가하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez un intervalle de rappel d'hydratation personnalisé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fügen Sie ein benutzerdefiniertes Erinnerungsintervall für die Flüssigkeitszufuhr hinzu."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregue un intervalo de recordatorio de hidratación personalizado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi un intervallo personalizzato per il promemoria dell'idratazione."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adicione um intervalo de lembrete de hidratação personalizado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавьте собственный интервал напоминания о гидратации."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أضف فاصلًا زمنيًا مخصصًا للتذكير بالترطيب."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel bir sıvı alımı hatırlatma aralığı ekleyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voeg een aangepast herinneringsinterval voor hydratatie toe."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj niestandardowy interwał przypomnienia o nawodnieniu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm khoảng thời gian nhắc nhở uống nước tùy chỉnh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มช่วงเวลาเตือนความจำให้ดื่มน้ำแบบกำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tambahkan interval pengingat hidrasi khusus."
+          }
         }
       }
     },
@@ -135,6 +405,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加自訂(分鐘):"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムを追加 (分):"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 정의 추가(분):"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une personnalisation (minutes) :"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefiniert hinzufügen (Minuten):"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar personalizado (minutos):"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi personalizzato (minuti):"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adicionar personalizado (minutos):"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить пользовательский (минуты):"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة مخصص (بالدقائق):"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel Ekle (dakika):"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aangepast toevoegen (minuten):"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj niestandardowe (minuty):"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm tùy chỉnh (phút):"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มกำหนดเอง (นาที):"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tambahkan Kustom (menit):"
           }
         }
       }
@@ -171,6 +531,96 @@
             "state" : "translated",
             "value" : "基本操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 작업"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opérations de base"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundlegende Operationen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones básicas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazioni di base"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operações Básicas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные операции"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العمليات الأساسية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel İşlemler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basisbewerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe operacje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động cơ bản"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินงานขั้นพื้นฐาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operasi Dasar"
+          }
         }
       }
     },
@@ -204,6 +654,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "補水提醒已關閉"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "休憩リマインダーがオフになっています"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴식 시간 알림이 사용 중지되었습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le rappel de pause est désactivé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Pausenerinnerung ist deaktiviert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El recordatorio de descanso está desactivado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il promemoria pausa è disattivato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O lembrete de intervalo está desativado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминание о перерыве отключено"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم إيقاف تذكير الاستراحة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mola hatırlatıcısı kapalı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauzeherinnering staat uit"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypomnienie o przerwie jest wyłączone"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lời nhắc nghỉ giải lao đang tắt"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การช่วยเตือนให้พักปิดอยู่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat istirahat tidak aktif"
           }
         }
       }
@@ -240,6 +780,96 @@
             "state" : "translated",
             "value" : "點擊「重設」可恢復內建間隔，並清除所有自訂間隔。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「リセット」をクリックして組み込みの間隔を復元し、すべてのカスタム間隔を削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 제공 간격을 복원하고 모든 사용자 정의 간격을 삭제하려면 재설정을 클릭합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Réinitialiser pour restaurer les intervalles intégrés et supprimer tous les intervalles personnalisés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken Sie auf „Zurücksetzen“, um die integrierten Intervalle wiederherzustellen und alle benutzerdefinierten Intervalle zu löschen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en Restablecer para restaurar los intervalos integrados y eliminar todos los personalizados."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare clic su Reimposta per ripristinare gli intervalli integrati ed eliminare tutti quelli personalizzati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique em Redefinir para restaurar os intervalos integrados e descartar todos os personalizados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Сбросить», чтобы восстановить встроенные интервалы и удалить все пользовательские."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق \"إعادة تعيين\" لاستعادة الفواصل الزمنية المضمنة وإسقاط جميع الفواصل الزمنية المخصصة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yerleşik aralıkları geri yüklemek ve tüm özel aralıkları bırakmak için Sıfırla'yı tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op Reset om de ingebouwde intervallen te herstellen en alle aangepaste intervallen te verwijderen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij Resetuj, aby przywrócić wbudowane interwały i usunąć wszystkie niestandardowe."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấp vào Đặt lại để khôi phục các khoảng thời gian cài sẵn và xóa tất cả các khoảng thời gian tùy chỉnh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกรีเซ็ตเพื่อเรียกคืนช่วงเวลาที่มีอยู่แล้วภายในและปล่อยช่วงเวลาที่กำหนดเองทั้งหมด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik Reset untuk memulihkan interval bawaan dan menghapus semua interval khusus."
+          }
         }
       }
     },
@@ -274,6 +904,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點擊「停止」結束提醒並清除倒數計時。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「停止」をクリックしてリマインダーを終了し、カウントダウンをクリアします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림을 종료하고 카운트다운을 지우려면 중지를 클릭하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Arrêter pour mettre fin au rappel et effacer le compte à rebours."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken Sie auf Stopp, um die Erinnerung zu beenden und den Countdown zu löschen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en Detener para finalizar el recordatorio y borrar la cuenta regresiva."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare clic su Interrompi per terminare il promemoria e cancellare il conto alla rovescia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique em Parar para encerrar o lembrete e limpar a contagem regressiva."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Стоп», чтобы завершить напоминание и очистить обратный отсчет."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق \"إيقاف\" لإنهاء التذكير ومسح العد التنازلي."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatıcıyı sonlandırmak ve geri sayımı temizlemek için Durdur'a tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op Stoppen om de herinnering te beëindigen en het aftellen te wissen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij Stop, aby zakończyć przypomnienie i wyczyścić odliczanie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấp vào Dừng để kết thúc lời nhắc và xóa đồng hồ đếm ngược."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกหยุดเพื่อสิ้นสุดการแจ้งเตือนและล้างการนับถอยหลัง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik Berhenti untuk mengakhiri pengingat dan menghapus hitungan mundur."
           }
         }
       }
@@ -310,6 +1030,96 @@
             "state" : "translated",
             "value" : "點擊自訂間隔旁的刪除按鈕即可移除。內建間隔不可刪除。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム間隔を削除するには、カスタム間隔の横にある削除ボタンをクリックします。組み込みの間隔は削除できません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 정의 간격 옆에 있는 삭제 버튼을 클릭하면 제거됩니다. 내장된 간격은 삭제할 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur le bouton Supprimer à côté d'un intervalle personnalisé pour le supprimer. Les intervalles intégrés ne peuvent pas être supprimés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken Sie neben einem benutzerdefinierten Intervall auf die Schaltfläche „Löschen“, um es zu entfernen. Eingebaute Intervalle können nicht gelöscht werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en el botón Eliminar junto a un intervalo personalizado para eliminarlo. Los intervalos integrados no se pueden eliminar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare clic sul pulsante Elimina accanto a un intervallo personalizzato per rimuoverlo. Gli intervalli incorporati non possono essere eliminati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique no botão excluir próximo a um intervalo personalizado para removê-lo. Os intervalos integrados não podem ser excluídos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите кнопку удаления рядом с пользовательским интервалом, чтобы удалить его. Встроенные интервалы удалить невозможно."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق زر الحذف بجوار الفاصل الزمني المخصص لإزالته. لا يمكن حذف الفواصل الزمنية المضمنة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel bir aralığı kaldırmak için yanındaki sil düğmesini tıklayın. Yerleşik aralıklar silinemez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op de verwijderknop naast een aangepast interval om het te verwijderen. Ingebouwde intervallen kunnen niet worden verwijderd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij przycisk usuwania obok niestandardowego interwału, aby go usunąć. Wbudowanych interwałów nie można usunąć."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấp vào nút xóa bên cạnh khoảng thời gian tùy chỉnh để xóa nó. Khoảng thời gian tích hợp không thể bị xóa."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกปุ่มลบถัดจากช่วงเวลาที่กำหนดเองเพื่อลบออก ไม่สามารถลบช่วงเวลาในตัวได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik tombol hapus di sebelah interval khusus untuk menghapusnya. Interval bawaan tidak dapat dihapus."
+          }
         }
       }
     },
@@ -343,6 +1153,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自訂時長"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム間隔"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞춤 간격"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalle personnalisé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefiniertes Intervall"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo personalizado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervallo personalizzato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo personalizado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пользовательский интервал"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفاصل الزمني المخصص"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel aralık"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aangepast interval"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niestandardowy interwał"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian tùy chỉnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลาที่กำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval khusus"
           }
         }
       }
@@ -379,6 +1279,96 @@
             "state" : "translated",
             "value" : "自訂間隔"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタム間隔"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞춤 간격"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalles personnalisés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefinierte Intervalle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalos personalizados"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalli personalizzati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalos personalizados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пользовательские интервалы"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فترات زمنية مخصصة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel Aralıklar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aangepaste intervallen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niestandardowe interwały"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian tùy chỉnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลาที่กำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval Kustom"
+          }
         }
       }
     },
@@ -413,6 +1403,96 @@
             "state" : "translated",
             "value" : "刪除"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "삭제"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijderen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus"
+          }
         }
       }
     },
@@ -446,6 +1526,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "別忘記喝點水！"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水を飲むことを忘れないでください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "물을 마시는 것을 잊지 마세요!"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "N'oubliez pas de boire de l'eau !"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vergessen Sie nicht, etwas Wasser zu trinken!"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¡No olvides beber un poco de agua!"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non dimenticare di bere un po' d'acqua!"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não se esqueça de beber um pouco de água!"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не забудьте выпить немного воды!"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا تنس أن تشرب بعض الماء!"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biraz su içmeyi unutmayın!"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vergeet niet wat water te drinken!"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie zapomnij napić się wody!"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đừng quên uống chút nước nhé!"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อย่าลืมดื่มน้ำบ้าง!"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jangan lupa minum air!"
           }
         }
       }
@@ -482,6 +1652,96 @@
             "state" : "translated",
             "value" : "在「新增自訂(分鐘)」輸入框中填入大於 0 的分鐘數，點擊新增按鈕或按回車鍵。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[カスタムの追加] フィールドに正の分数を入力し、追加ボタンをクリックするか、Return キーを押します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 정의 추가 필드에 양수(분)를 입력하고 추가 버튼을 클릭하거나 Return 키를 누르십시오."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrez un nombre positif de minutes dans le champ Ajouter une personnalisation et cliquez sur le bouton Ajouter ou appuyez sur Retour."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie im Feld „Benutzerdefiniert hinzufügen“ eine positive Anzahl von Minuten ein und klicken Sie auf die Schaltfläche „Hinzufügen“ oder drücken Sie die Eingabetaste."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingrese una cantidad positiva de minutos en el campo Agregar personalizado y haga clic en el botón Agregar o presione Retorno."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci un numero positivo di minuti nel campo Aggiungi personalizzato e fai clic sul pulsante Aggiungi oppure premi Invio."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insira um número positivo de minutos no campo Adicionar personalizado e clique no botão Adicionar ou pressione Retornar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите положительное количество минут в поле «Добавить пользовательское» и нажмите кнопку «Добавить» или нажмите «Return»."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل عددًا موجبًا من الدقائق في الحقل \"إضافة مخصص\" وانقر فوق زر الإضافة، أو اضغط على \"رجوع\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel Ekle alanına pozitif bir dakika sayısı girin ve ekle düğmesini tıklayın veya Return tuşuna basın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer een positief aantal minuten in het veld Aangepast toevoegen in en klik op de knop Toevoegen, of druk op Return."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wpisz dodatnią liczbę minut w polu Dodaj niestandardowe i kliknij przycisk dodawania lub naciśnij klawisz Return."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập số phút dương vào trường Thêm tùy chỉnh và nhấp vào nút thêm hoặc nhấn Return."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนจำนวนนาทีเป็นจำนวนบวกในช่องเพิ่มแบบกำหนดเอง แล้วคลิกปุ่มเพิ่ม หรือกด Return"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan jumlah menit positif di bidang Tambah Kustom dan klik tombol tambah, atau tekan Return."
+          }
         }
       }
     },
@@ -516,6 +1776,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖 1：狀態列彈出視窗版面"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 1: ステータス バーのポップオーバー レイアウト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 1: 상태 표시줄 팝오버 레이아웃"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 1 : Disposition contextuelle de la barre d'état"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 1: Popover-Layout der Statusleiste"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Diseño de ventana emergente de la barra de estado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: layout popover della barra di stato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Layout popover da barra de status"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рисунок 1. Макет всплывающего окна строки состояния."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشكل 1: تخطيط القائمة المنبثقة لشريط الحالة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şekil 1: Durum çubuğu açılır düzeni"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figuur 1: Popover-indeling van de statusbalk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rysunek 1: Układ wyskakującego paska stanu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hình 1: Bố cục popover trên thanh trạng thái"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปที่ 1: เค้าโครงป๊อปโอเวอร์บนแถบสถานะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gambar 1: Tata letak popover bilah status"
           }
         }
       }
@@ -552,6 +1902,96 @@
             "state" : "translated",
             "value" : "補水"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "水分補給"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수분공급"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hydratation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flüssigkeitszufuhr"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidratación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idratazione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidratação"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Увлажнение"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الترطيب"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidrasyon"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hydratatie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nawilżenie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hydrat hóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การให้ความชุ่มชื้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hidrasi"
+          }
         }
       }
     },
@@ -586,6 +2026,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "如果通知權限被拒絕，彈出視窗會顯示警告，並提供開啟系統設定的按鈕。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知の許可が拒否された場合、ポップオーバーに警告とシステム設定を開くボタンが表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 권한이 거부되면 팝오버에 시스템 설정을 여는 버튼과 함께 경고가 표시됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si l'autorisation de notification est refusée, la fenêtre contextuelle affiche un avertissement avec un bouton qui ouvre les paramètres système."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn die Benachrichtigungsberechtigung verweigert wird, zeigt das Popover eine Warnung mit einer Schaltfläche an, die die Systemeinstellungen öffnet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si se deniega el permiso de notificación, la ventana emergente muestra una advertencia con un botón que abre Configuración del sistema."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se l'autorizzazione alla notifica viene negata, il popover mostra un avviso con un pulsante che apre le Impostazioni di sistema."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se a permissão de notificação for negada, o popover mostra um aviso com um botão que abre as Configurações do Sistema."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если в разрешении на уведомление отказано, во всплывающем окне отображается предупреждение с кнопкой, которая открывает настройки системы."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إذا تم رفض إذن الإشعار، فسيعرض الجزء المنبثق تحذيرًا مع زر يفتح إعدادات النظام."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirim izni reddedilirse açılır pencerede Sistem Ayarlarını açan bir düğme içeren bir uyarı görüntülenir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als de meldingstoestemming wordt geweigerd, toont de popover een waarschuwing met een knop waarmee Systeeminstellingen worden geopend."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeśli zezwolenie na powiadomienie zostanie odrzucone, w wyskakującym okienku wyświetli się ostrzeżenie z przyciskiem otwierającym Ustawienia systemowe."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu quyền thông báo bị từ chối, cửa sổ bật lên sẽ hiển thị cảnh báo bằng nút mở Cài đặt hệ thống."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หากการอนุญาตการแจ้งเตือนถูกปฏิเสธ หน้าต่างป๊อปโอเวอร์จะแสดงคำเตือนพร้อมปุ่มที่เปิดการตั้งค่าระบบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jika izin notifikasi ditolak, popover menampilkan peringatan dengan tombol yang membuka Pengaturan Sistem."
           }
         }
       }
@@ -622,6 +2152,96 @@
             "state" : "translated",
             "value" : "介面說明"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターフェース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인터페이스"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интерфейс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arayüz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfejs"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antarmuka"
+          }
         }
       }
     },
@@ -655,6 +2275,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "提醒間隔"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간격"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervall"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervallo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интервал"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفاصل الزمني"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aralık"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interwał"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "selang waktu"
           }
         }
       }
@@ -691,6 +2401,96 @@
             "state" : "translated",
             "value" : "間隔：一排間隔按鈕，用於選擇提醒的觸發頻率。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔: リマインダーを起動する頻度を選択するための間隔ボタンのストリップ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간격: 알림이 실행되는 빈도를 선택하기 위한 간격 버튼 스트립입니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalle : une bande de boutons d'intervalle permettant de choisir la fréquence à laquelle le rappel se déclenche."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervall: Eine Reihe von Intervallschaltflächen zur Auswahl, wie oft die Erinnerung ausgelöst wird."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo: una franja de botones de intervalo para elegir con qué frecuencia se activa el recordatorio."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervallo: una serie di pulsanti di intervallo per scegliere la frequenza con cui viene attivato il promemoria."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo: uma faixa de botões de intervalo para escolher a frequência com que o lembrete é acionado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интервал: полоса кнопок интервала для выбора частоты срабатывания напоминания."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفاصل الزمني: شريط من أزرار الفاصل الزمني لاختيار عدد مرات تشغيل التذكير."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aralık: hatırlatıcının ne sıklıkta tetikleneceğini seçmek için aralık düğmeleri şeridi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval: een reeks intervalknoppen waarmee u kunt kiezen hoe vaak de herinnering wordt geactiveerd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interwał: pasek przycisków interwałów umożliwiających wybór częstotliwości uruchamiania przypomnienia."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian: một dải các nút khoảng thời gian để chọn tần suất kích hoạt lời nhắc."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลา: แถบปุ่มช่วงเวลาสำหรับเลือกความถี่ในการเตือนความจำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval: serangkaian tombol interval untuk memilih seberapa sering pengingat diaktifkan."
+          }
         }
       }
     },
@@ -726,6 +2526,96 @@
             "state" : "translated",
             "value" : "管理您的自訂提醒時長。點擊刪除按鈕可刪除自定義時長。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムのリマインダー間隔を管理します。カスタム間隔を削除するには、削除ボタンをクリックします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맞춤 알림 간격을 관리하세요. 사용자 지정 간격을 제거하려면 삭제 버튼을 클릭하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gérez vos intervalles de rappel personnalisés. Cliquez sur le bouton Supprimer pour supprimer les intervalles personnalisés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwalten Sie Ihre benutzerdefinierten Erinnerungsintervalle. Klicken Sie auf die Schaltfläche „Löschen“, um benutzerdefinierte Intervalle zu entfernen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administre sus intervalos de recordatorio personalizados. Haga clic en el botón Eliminar para eliminar intervalos personalizados."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestisci i tuoi intervalli di promemoria personalizzati. Fare clic sul pulsante Elimina per rimuovere gli intervalli personalizzati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerencie seus intervalos de lembretes personalizados. Clique no botão excluir para remover intervalos personalizados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управляйте собственными интервалами напоминаний. Нажмите кнопку «Удалить», чтобы удалить пользовательские интервалы."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة فترات التذكير المخصصة الخاصة بك. انقر فوق زر الحذف لإزالة الفواصل الزمنية المخصصة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel hatırlatma aralıklarınızı yönetin. Özel aralıkları kaldırmak için sil düğmesini tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beheer uw aangepaste herinneringsintervallen. Klik op de knop Verwijderen om aangepaste intervallen te verwijderen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zarządzaj niestandardowymi interwałami przypomnień. Kliknij przycisk usuwania, aby usunąć niestandardowe interwały."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý khoảng thời gian nhắc nhở tùy chỉnh của bạn. Nhấp vào nút xóa để xóa khoảng thời gian tùy chỉnh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จัดการช่วงเวลาเตือนความจำที่คุณกำหนดเอง คลิกปุ่มลบเพื่อลบช่วงเวลาที่กำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kelola interval pengingat khusus Anda. Klik tombol hapus untuk menghapus interval khusus."
+          }
         }
       }
     },
@@ -759,6 +2649,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下次休息：%1$lld 分鐘"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次の休憩: %1$lld 分"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다음 휴식 시간: %1$lld분"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prochaine pause : %1$lld minutes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste Pause: %1$lld Min"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo descanso: %1$lld minutos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prossima pausa: %1$lld min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo intervalo: %1$lld minutos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следующий перерыв: %1$lld мин."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاستراحة التالية: %1$lld دقيقة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonraki mola: %1$lld dakika"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende pauze: %1$lld minuten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Następna przerwa: %1$lld min"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giờ nghỉ tiếp theo: %1$lld phút"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงพักถัดไป: %1$lld นาที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istirahat berikutnya: %1$lld mnt"
           }
         }
       }
@@ -794,6 +2774,96 @@
             "state" : "translated",
             "value" : "下次休息：1分鐘"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次の休憩: 1 分"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다음 휴식 시간: 1분"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prochaine pause : 1 min"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste Pause: 1 Min"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo descanso: 1 min"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prossima pausa: 1 min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo intervalo: 1 min"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следующий перерыв: 1 мин."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاستراحة التالية: دقيقة واحدة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonraki mola: 1 dakika"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende pauze: 1 min"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Następna przerwa: 1 min"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giờ nghỉ tiếp theo: 1 phút"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พักถัดไป: 1 นาที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istirahat berikutnya: 1 menit"
+          }
         }
       }
     },
@@ -827,6 +2897,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "下次休息：不到1分鐘"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "次の休憩: 1 分未満"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다음 휴식 시간: 1분 미만"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prochaine pause : moins de 1 min"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste Pause: weniger als 1 Minute"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo descanso: menos de 1 min."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prossima pausa: meno di 1 min"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Próximo intervalo: menos de 1 min"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Следующий перерыв: менее 1 минуты"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الاستراحة التالية: أقل من دقيقة واحدة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonraki mola: 1 dakikadan az"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volgende pauze: minder dan 1 min"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Następna przerwa: mniej niż 1 min"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giờ nghỉ tiếp theo: dưới 1 phút"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงพักถัดไป: น้อยกว่า 1 นาที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istirahat berikutnya: kurang dari 1 menit"
           }
         }
       }
@@ -863,6 +3023,96 @@
             "state" : "translated",
             "value" : "注意事項"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注意事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remarques"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Примечания"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opmerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notatki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi chú"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมายเหตุ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catatan"
+          }
         }
       }
     },
@@ -897,6 +3147,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通知警告：當通知權限被拒絕時顯示，並提供跳轉到系統設定的入口。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知警告: 通知が無効になっている場合に、システム設定へのリンクとともに表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 경고: 알림이 비활성화되면 시스템 설정 링크와 함께 표시됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avertissement de notification : apparaît lorsque les notifications sont désactivées, avec un lien vers les paramètres système."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benachrichtigungswarnung: erscheint, wenn Benachrichtigungen deaktiviert sind, mit einem Link zu den Systemeinstellungen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advertencia de notificación: aparece cuando las notificaciones están deshabilitadas, con un enlace a Configuración del sistema."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avviso notifiche: appare quando le notifiche sono disabilitate, con un collegamento alle Impostazioni di sistema."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aviso de notificação: aparece quando as notificações estão desativadas, com um link para Configurações do sistema."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предупреждение об уведомлении: появляется, когда уведомления отключены, со ссылкой на настройки системы."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحذير الإشعارات: يظهر عند تعطيل الإشعارات، مع رابط إلى إعدادات النظام."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirim uyarısı: Bildirimler devre dışı bırakıldığında Sistem Ayarlarına bir bağlantıyla birlikte görüntülenir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meldingswaarschuwing: verschijnt wanneer meldingen zijn uitgeschakeld, met een link naar Systeeminstellingen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostrzeżenie o powiadomieniu: pojawia się, gdy powiadomienia są wyłączone, z łączem do Ustawień systemowych."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cảnh báo thông báo: xuất hiện khi thông báo bị tắt, có liên kết đến Cài đặt hệ thống."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำเตือนการแจ้งเตือน: ปรากฏขึ้นเมื่อปิดการแจ้งเตือน โดยมีลิงก์ไปยังการตั้งค่าระบบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peringatan notifikasi: muncul ketika notifikasi dinonaktifkan, dengan tautan ke Pengaturan Sistem."
           }
         }
       }
@@ -933,6 +3273,96 @@
             "state" : "translated",
             "value" : "通知已禁用"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知が無効になっています"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림이 비활성화되었습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications désactivées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benachrichtigungen deaktiviert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notificaciones deshabilitadas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifiche disabilitate"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notificações desativadas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уведомления отключены"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإخطارات معطلة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirimler Devre Dışı Bırakıldı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meldingen uitgeschakeld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Powiadomienia wyłączone"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thông báo bị vô hiệu hóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแจ้งเตือนถูกปิดใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifikasi Dinonaktifkan"
+          }
         }
       }
     },
@@ -967,6 +3397,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟設定"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir les paramètres"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie Einstellungen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir configuración"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri Impostazioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra Configurações"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть настройки"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح الإعدادات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarları Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instellingen openen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz Ustawienia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở cài đặt"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดการตั้งค่า"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka Pengaturan"
           }
         }
       }
@@ -1003,6 +3523,96 @@
             "state" : "translated",
             "value" : "開啟設定，進入「喝水」頁面。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「設定」を開き、「Eye Care」ページに移動します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정을 열고 안과 진료 페이지로 이동하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez Paramètres et accédez à la page Soins oculaires."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie die Einstellungen und gehen Sie zur Seite „Augenpflege“."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra Configuración y vaya a la página Cuidado de los ojos."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri Impostazioni e vai alla pagina Cura degli occhi."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra Configurações e vá para a página Eye Care."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте «Настройки» и перейдите на страницу «Уход за глазами»."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح الإعدادات وانتقل إلى صفحة العناية بالعيون."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar'ı açın ve Göz Bakımı sayfasına gidin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Instellingen en ga naar de pagina Oogzorg."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz Ustawienia i przejdź do strony Pielęgnacja oczu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở Cài đặt và đi tới trang Chăm sóc mắt."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดการตั้งค่าแล้วไปที่หน้าการดูแลดวงตา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka Pengaturan dan buka halaman Perawatan Mata."
+          }
         }
       }
     },
@@ -1037,6 +3647,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟選單列彈出視窗，點擊「開始」開啟提醒。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューバーのポップオーバーを開き、「開始」をクリックしてリマインダーを開始します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메뉴바 팝오버를 열고 시작을 클릭하여 알림을 시작하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez la fenêtre contextuelle de la barre de menu et cliquez sur Démarrer pour lancer le rappel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie das Popover in der Menüleiste und klicken Sie auf „Start“, um mit der Erinnerung zu beginnen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra la ventana emergente de la barra de menú y haga clic en Iniciar para comenzar el recordatorio."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri il popover della barra dei menu e fai clic su Avvia per avviare il promemoria."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra o popover da barra de menu e clique em Iniciar para iniciar o lembrete."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте всплывающее меню в строке меню и нажмите «Пуск», чтобы начать напоминание."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح القائمة المنبثقة في شريط القائمة، ثم انقر فوق \"ابدأ\" لبدء التذكير."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menü çubuğu açılır penceresini açın ve hatırlatıcıyı başlatmak için Başlat'a tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open de menubalkpopover en klik op Start om de herinnering te starten."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz wyskakujące okienko na pasku menu i kliknij Start, aby rozpocząć przypomnienie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở cửa sổ bật lên trên thanh menu và nhấp vào Bắt đầu để bắt đầu lời nhắc."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดป๊อปโอเวอร์บนแถบเมนูแล้วคลิกเริ่มเพื่อเริ่มการแจ้งเตือน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka popover bilah menu dan klik Mulai untuk memulai pengingat."
           }
         }
       }
@@ -1073,6 +3773,96 @@
             "state" : "translated",
             "value" : "概述"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descripción general"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visão geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Bakış"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overzicht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng quan"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikhtisar"
+          }
         }
       }
     },
@@ -1107,6 +3897,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在「間隔」區選擇間隔以改變提醒頻率，修改會立即生效。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[間隔] で間隔を選択し、リマインダーを起動する頻度を変更します。変更はすぐに有効になります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림이 실행되는 빈도를 변경하려면 간격 아래에서 간격을 선택하세요. 변경 사항은 즉시 적용됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un intervalle sous Intervalle pour modifier la fréquence à laquelle le rappel se déclenche ; le changement prend effet immédiatement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie unter „Intervall“ ein Intervall aus, um zu ändern, wie oft die Erinnerung ausgelöst wird. Die Änderung wird sofort wirksam."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elija un intervalo en Intervalo para cambiar la frecuencia con la que se activa el recordatorio; el cambio entra en vigor inmediatamente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un intervallo in Intervallo per modificare la frequenza con cui viene attivato il promemoria; la modifica ha effetto immediato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha um intervalo em Intervalo para alterar a frequência com que o lembrete é acionado; a alteração entra em vigor imediatamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите интервал в разделе «Интервал», чтобы изменить частоту срабатывания напоминания; изменение вступает в силу немедленно."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر فاصلًا زمنيًا ضمن الفاصل الزمني لتغيير عدد مرات تشغيل التذكير؛ يسري التغيير على الفور."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatıcının ne sıklıkta tetikleneceğini değiştirmek için Aralık altında bir aralık seçin; değişiklik hemen yürürlüğe girer."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een interval onder Interval om te wijzigen hoe vaak de herinnering wordt geactiveerd; de wijziging wordt onmiddellijk van kracht."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz interwał w obszarze Interwał, aby zmienić częstotliwość uruchamiania przypomnienia; zmiana staje się skuteczna natychmiast."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một khoảng thời gian trong Khoảng thời gian để thay đổi tần suất lời nhắc kích hoạt; the change takes effect immediately."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกช่วงเวลาภายใต้ Interval เพื่อเปลี่ยนความถี่ในการเตือนความจำ การเปลี่ยนแปลงจะมีผลทันที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih interval di bawah Interval untuk mengubah seberapa sering pengingat diaktifkan; perubahan tersebut akan segera berlaku."
           }
         }
       }
@@ -1143,6 +4023,96 @@
             "state" : "translated",
             "value" : "請在系統設定中啟用通知，以便接收休息提醒。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "休憩リマインダーを受信するには、システム設定で通知を有効にしてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴식 시간 알림을 받으려면 시스템 설정에서 알림을 활성화하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veuillez activer les notifications dans les paramètres système pour recevoir des rappels de pause."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte aktivieren Sie Benachrichtigungen in den Systemeinstellungen, um Pausenerinnerungen zu erhalten."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilite las notificaciones en Configuración del sistema para recibir recordatorios de descanso."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita le notifiche nelle Impostazioni di sistema per ricevere promemoria sulle pause."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ative as notificações nas configurações do sistema para receber lembretes de intervalos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пожалуйста, включите уведомления в настройках системы, чтобы получать напоминания о перерывах."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى تمكين الإشعارات في إعدادات النظام لتلقي تذكيرات بالاستراحة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mola hatırlatmaları almak için lütfen Sistem Ayarlarında bildirimleri etkinleştirin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel meldingen in Systeeminstellingen in om pauzeherinneringen te ontvangen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby otrzymywać przypomnienia o przerwach, włącz powiadomienia w Ustawieniach systemu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vui lòng bật thông báo trong Cài đặt hệ thống để nhận lời nhắc nghỉ giải lao."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โปรดเปิดใช้งานการแจ้งเตือนในการตั้งค่าระบบเพื่อรับการแจ้งเตือนการพัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harap aktifkan notifikasi di Pengaturan Sistem untuk menerima pengingat istirahat."
+          }
         }
       }
     },
@@ -1177,6 +4147,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每2小時提醒你補水"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2時間ごとに水分補給をするようリマインドする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2시간마다 수분을 섭취하도록 알림"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rappelez-vous de rester hydraté toutes les 2 heures"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnern Sie Sie daran, alle 2 Stunden ausreichend Flüssigkeit zu sich zu nehmen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recuerda mantenerte hidratado cada 2 horas."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ricordarti di rimanere idratato ogni 2 ore"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lembre você de se manter hidratado a cada 2 horas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминайте о необходимости питья каждые 2 часа"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أذكرك بالبقاء رطبًا كل ساعتين"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her 2 saatte bir susuz kalmamanızı hatırlatın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinner je eraan om elke 2 uur gehydrateerd te blijven"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypominaj o konieczności nawadniania się co 2 godziny"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remind you to stay hydrated every 2 hours"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เตือนให้คุณดื่มน้ำให้เพียงพอทุกๆ 2 ชั่วโมง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengingatkan Anda untuk tetap terhidrasi setiap 2 jam"
           }
         }
       }
@@ -1213,6 +4273,96 @@
             "state" : "translated",
             "value" : "提醒行為"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リマインダーの動作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 동작"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportement de rappel"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungsverhalten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamiento de recordatorio"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamento del promemoria"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamento de lembrete"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминание о поведении"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سلوك التذكير"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatma Davranışı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinneringsgedrag"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zachowanie przypominające"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hành vi nhắc nhở"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พฤติกรรมเตือนความจำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perilaku Pengingat"
+          }
         }
       }
     },
@@ -1246,6 +4396,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "提醒間隔"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リマインダーの間隔"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림 간격"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalles de rappel"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erinnerungsintervalle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalos de recordatorio"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalli di promemoria"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalos de lembrete"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интервалы напоминаний"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فترات التذكير"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatma Aralıkları"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herinneringsintervallen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interwały przypomnienia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian nhắc nhở"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลาเตือนความจำ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval Pengingat"
           }
         }
       }
@@ -1282,6 +4522,96 @@
             "state" : "translated",
             "value" : "如果刪除的是目前選中的間隔，會自動回退到第一個內建間隔。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在選択されている間隔を削除すると、最初の組み込み間隔に戻ります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 선택된 간격을 제거하면 첫 번째 기본 제공 간격으로 돌아갑니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La suppression d'un intervalle actuellement sélectionné revient au premier intervalle intégré."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durch das Entfernen eines aktuell ausgewählten Intervalls wird auf das erste integrierte Intervall zurückgegriffen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Al eliminar un intervalo que está seleccionado actualmente, se vuelve al primer intervalo integrado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La rimozione di un intervallo attualmente selezionato riporta al primo intervallo incorporato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A remoção de um intervalo atualmente selecionado retorna ao primeiro intervalo integrado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "При удалении выбранного в данный момент интервала происходит возврат к первому встроенному интервалу."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تؤدي إزالة الفاصل الزمني المحدد حاليًا إلى الرجوع إلى الفاصل الزمني الأول المضمن."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halihazırda seçili olan bir aralığın kaldırılması, ilk yerleşik aralığa geri döner."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het verwijderen van een interval dat momenteel is geselecteerd, valt terug naar het eerste ingebouwde interval."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usunięcie aktualnie wybranego interwału powoduje powrót do pierwszego wbudowanego interwału."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc xóa quãng hiện đang được chọn sẽ quay trở lại quãng tích hợp đầu tiên."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การลบช่วงเวลาที่เลือกอยู่ในปัจจุบันจะกลับไปเป็นช่วงเวลาที่มีอยู่แล้วภายในครั้งแรก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menghapus interval yang saat ini dipilih akan kembali ke interval bawaan pertama."
+          }
         }
       }
     },
@@ -1315,6 +4645,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重設"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재설정"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurücksetzen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reiniciar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redefinir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сброс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تعيين"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sıfırla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw instellen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zresetuj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt lại"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเซ็ต"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setel ulang"
           }
         }
       }
@@ -1350,6 +4770,96 @@
             "state" : "translated",
             "value" : "恢復預設時長"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトの間隔にリセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 간격으로 재설정"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser les intervalles par défaut"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Standardintervalle zurücksetzen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restablecer los intervalos predeterminados"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina gli intervalli predefiniti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redefinir para intervalos padrão"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сброс к интервалам по умолчанию"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة التعيين إلى الفواصل الزمنية الافتراضية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan Aralıklara Sıfırla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetten naar standaardintervallen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przywróć domyślne interwały"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt lại về khoảng thời gian mặc định"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเซ็ตเป็นช่วงเวลาเริ่มต้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atur Ulang ke Interval Default"
+          }
         }
       }
     },
@@ -1383,6 +4893,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "恢復內建提醒時長。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "組み込みのリマインダー間隔を復元します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내장된 알림 간격을 복원합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurez les intervalles de rappel intégrés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellen Sie die integrierten Erinnerungsintervalle wieder her."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaure los intervalos de recordatorio integrados."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina gli intervalli di promemoria integrati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaure os intervalos de lembrete integrados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Восстановите встроенные интервалы напоминаний."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استعادة فترات التذكير المضمنة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yerleşik hatırlatma aralıklarını geri yükleyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herstel de ingebouwde herinneringsintervallen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przywróć wbudowane interwały przypomnień."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khôi phục khoảng thời gian nhắc nhở tích hợp."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คืนค่าช่วงเวลาเตือนความจำในตัว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kembalikan interval pengingat bawaan."
           }
         }
       }
@@ -1419,6 +5019,96 @@
             "state" : "translated",
             "value" : "設定頁：在「提醒間隔」分組下，包含內建間隔、新增自訂間隔輸入框和重設按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定ページ: [リマインダー間隔] の下に、組み込みの間隔、カスタム フィールドの追加、およびリセット ボタンがあります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정 페이지: 알림 간격 아래에 내장된 간격, 사용자 정의 추가 필드 및 재설정 버튼이 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page Paramètres : sous Intervalles de rappel, les intervalles intégrés, le champ d'ajout personnalisé et le bouton de réinitialisation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seite „Einstellungen“: unter „Erinnerungsintervalle“ die integrierten Intervalle, das Feld „Benutzerdefiniertes Hinzufügen“ und die Schaltfläche „Zurücksetzen“."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página de configuración: en Intervalos de recordatorio, los intervalos integrados, el campo Agregar personalizado y el botón de reinicio."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina Impostazioni: in Intervalli promemoria, gli intervalli integrati, il campo personalizzato aggiuntivo e il pulsante di ripristino."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página Configurações: em Intervalos de lembrete, os intervalos integrados, o campo adicionar personalizado e o botão de redefinição."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Страница настроек: в разделе «Интервалы напоминаний» встроенные интервалы, поле «Добавить пользовательское» и кнопка сброса."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "صفحة الإعدادات: ضمن فترات التذكير، والفواصل الزمنية المضمنة، وحقل الإضافة المخصص، وزر إعادة الضبط."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar sayfası: Hatırlatma Aralıkları altında yerleşik aralıklar, özel ekleme alanı ve sıfırlama düğmesi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina Instellingen: onder Herinneringsintervallen, de ingebouwde intervallen, het aangepaste veld voor toevoegen en de resetknop."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strona ustawień: w obszarze Interwały przypomnień wbudowane interwały, pole dodawania niestandardowego i przycisk resetowania."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trang cài đặt: trong Khoảng thời gian nhắc nhở, khoảng thời gian tích hợp, trường bổ sung tùy chỉnh và nút đặt lại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าการตั้งค่า: ใต้ช่วงเวลาเตือนความจำ ช่วงเวลาในตัว ช่องเพิ่มแบบกำหนดเอง และปุ่มรีเซ็ต"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halaman pengaturan: di bawah Interval Pengingat, interval bawaan, bidang tambahan khusus, dan tombol reset."
+          }
         }
       }
     },
@@ -1453,6 +5143,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開始"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スタート"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inizia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Começar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Старт"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابدأ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begin"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zacznij"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bắt đầu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่ม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mulai"
           }
         }
       }
@@ -1489,6 +5269,96 @@
             "state" : "translated",
             "value" : "開始 / 停止：位於彈出視窗頭部的控制按鈕。它顯示的是下一步可執行的動作，因此提醒執行中時顯示「停止」。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開始/停止: ポップオーバーヘッダーのコントロールボタン。次のアクションが表示されるため、リマインダーの実行中に「停止」と表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작/중지: 팝오버 헤더의 제어 버튼입니다. 다음 작업이 표시되므로 알림이 실행되는 동안 중지라고 표시됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start/Stop : le bouton de commande dans l’en-tête du popover. Il affiche l'action suivante, donc il lit Stop pendant que le rappel est en cours."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start/Stopp: die Steuerschaltfläche im Popover-Header. Es zeigt die nächste Aktion an und lautet daher „Stopp“, während die Erinnerung ausgeführt wird."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar / Detener: el botón de control en el encabezado emergente. Muestra la siguiente acción, por lo que dice Detener mientras se ejecuta el recordatorio."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start/Stop: il pulsante di controllo nell'intestazione del popover. Mostra l'azione successiva, quindi viene visualizzato Interrompi mentre il promemoria è in esecuzione."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar/Parar: o botão de controle no cabeçalho popover. Ele mostra a próxima ação, então aparece Parar enquanto o lembrete está em execução."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Старт/Стоп: кнопка управления в заголовке всплывающего окна. Он показывает следующее действие, поэтому во время работы напоминания на нем написано «Стоп»."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البدء / الإيقاف: زر التحكم الموجود في الرأس المنبثق. يعرض الإجراء التالي، لذلك يقرأ \"إيقاف\" أثناء تشغيل التذكير."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlat / Durdur: açılır başlıktaki kontrol düğmesi. Bir sonraki eylemi gösterir, dolayısıyla hatırlatıcı çalışırken Durdur yazar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start / Stop: de bedieningsknop in de popover-header. Het toont de volgende actie, dus er staat Stop terwijl de herinnering actief is."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start/Stop: przycisk sterujący w nagłówku wyskakującego okienka. Pokazuje następną akcję, więc podczas działania przypomnienia wyświetla się komunikat Zatrzymaj."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start/Stop: nút điều khiển ở tiêu đề popover. Nó hiển thị hành động tiếp theo nên có nội dung Dừng trong khi lời nhắc đang chạy."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่ม / หยุด: ปุ่มควบคุมในส่วนหัวป๊อปโอเวอร์ มันแสดงการกระทำถัดไป ดังนั้นจึงอ่านว่าหยุดในขณะที่การเตือนความจำทำงานอยู่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mulai / Berhenti: tombol kontrol di header popover. Ini menunjukkan tindakan selanjutnya, jadi terbaca Berhenti saat pengingat sedang berjalan."
+          }
         }
       }
     },
@@ -1522,6 +5392,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "狀態"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステータス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statut"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статус"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحالة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
           }
         }
       }
@@ -1558,6 +5518,96 @@
             "state" : "translated",
             "value" : "狀態：提醒的執行狀態、距離下次休息的剩餘時間，以及今天的休息次數。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステータス: リマインダーの状態、次の休憩までの時間、および今日の休憩回数。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상태: 알림 상태, 다음 휴식 시간까지의 시간, 오늘의 휴식 횟수."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statut : l'état du rappel, le temps restant jusqu'à la prochaine pause et le nombre de pauses du jour."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status: der Erinnerungsstatus, die Zeit bis zur nächsten Pause und die Anzahl der heutigen Pausen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estado: el estado del recordatorio, el tiempo hasta el próximo descanso y el recuento de descansos de hoy."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stato: lo stato del promemoria, il tempo rimanente fino alla pausa successiva e il conteggio delle pause odierne."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status: o estado do lembrete, o tempo até o próximo intervalo e a contagem do intervalo de hoje."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статус: состояние напоминания, время до следующего перерыва и счетчик сегодняшних перерывов."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحالة: حالة التذكير، والوقت حتى الاستراحة التالية، وعدد الاستراحة لهذا اليوم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum: hatırlatma durumu, bir sonraki molaya kalan süre ve bugünkü mola sayısı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status: de herinneringsstatus, de tijd tot de volgende pauze en het aantal pauzes van vandaag."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status: stan przypomnienia, czas do następnej przerwy i liczba dzisiejszych przerw."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trạng thái: trạng thái nhắc nhở, thời gian cho đến giờ nghỉ tiếp theo và số lượng giờ nghỉ hôm nay."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ: สถานะการเตือน เวลาจนถึงการพักครั้งถัดไป และจำนวนการพักของวันนี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status: status pengingat, waktu hingga istirahat berikutnya, dan hitungan istirahat hari ini."
+          }
         }
       }
     },
@@ -1592,6 +5642,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중지"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopp"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detener"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стоп"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقف"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durdur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatrzymaj się"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dừng lại"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berhenti"
           }
         }
       }
@@ -1628,6 +5768,96 @@
             "state" : "translated",
             "value" : "休息計數每天重置，記錄當天已完成的休息次數。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "休憩カウンターは毎日リセットされ、今日取られた休憩の数を記録します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴식 카운터는 매일 재설정되며 오늘 몇 번의 휴식을 취했는지 기록합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le compteur de pauses se réinitialise chaque jour et enregistre le nombre de pauses prises aujourd'hui."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Pausenzähler wird jeden Tag zurückgesetzt und zeichnet auf, wie viele Pausen heute gemacht wurden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El contador de descansos se reinicia cada día y registra cuántos descansos se han tomado hoy."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il contatore delle pause si azzera ogni giorno e registra quante pause sono state effettuate oggi."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O contador de intervalos é zerado a cada dia e registra quantas pausas foram feitas hoje."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счетчик перерывов сбрасывается каждый день и записывает, сколько перерывов было сделано сегодня."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تتم إعادة ضبط عداد الاستراحة كل يوم ويسجل عدد فترات الاستراحة التي تم أخذها اليوم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mola sayacı her gün sıfırlanır ve bugün kaç mola verildiğini kaydeder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De pauzeteller wordt elke dag gereset en registreert hoeveel pauzes er vandaag zijn genomen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Licznik przerw resetuje się każdego dnia i rejestruje liczbę przerw zrobionych danego dnia."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bộ đếm thời gian nghỉ sẽ được đặt lại mỗi ngày và ghi lại số lần nghỉ giải lao đã được thực hiện trong ngày hôm nay."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวนับการพักจะรีเซ็ตในแต่ละวันและบันทึกจำนวนการพักในวันนี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penghitung istirahat direset setiap hari dan mencatat berapa banyak istirahat yang telah dilakukan hari ini."
+          }
         }
       }
     },
@@ -1662,6 +5892,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "休息浮層是一個不接收互動的視窗，不會阻塞滑鼠與鍵盤操作。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブレーク オーバーレイは非対話型ウィンドウです。マウスやキーボードをブロックしません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중단 오버레이는 비대화형 창입니다. 마우스나 키보드를 차단하지 않습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superposition de pauses est une fenêtre non interactive ; il ne bloque ni la souris ni le clavier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Pausen-Overlay ist ein nicht interaktives Fenster. Es blockiert weder die Maus noch die Tastatur."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superposición de pausa es una ventana no interactiva; no bloquea el mouse ni el teclado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sovrapposizione di interruzione è una finestra non interattiva; non blocca il mouse o la tastiera."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sobreposição de quebra é uma janela não interativa; não bloqueia o mouse ou o teclado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наложение разрыва представляет собой неинтерактивное окно; он не блокирует мышь или клавиатуру."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تراكب الفاصل عبارة عن نافذة غير تفاعلية؛ ولا يمنع الماوس أو لوحة المفاتيح."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ara katmanı etkileşimli olmayan bir penceredir; fareyi veya klavyeyi engellemez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De break-overlay is een niet-interactief venster; het blokkeert de muis of het toetsenbord niet."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nakładka przerwania jest oknem nieinteraktywnym; nie blokuje myszy ani klawiatury."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lớp phủ ngắt là một cửa sổ không tương tác; nó không chặn chuột hoặc bàn phím."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โอเวอร์เลย์ตัวแบ่งเป็นหน้าต่างที่ไม่โต้ตอบ มันไม่ได้ปิดกั้นเมาส์หรือคีย์บอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Break overlay adalah jendela non-interaktif; itu tidak menghalangi mouse atau keyboard."
           }
         }
       }
@@ -1698,6 +6018,96 @@
             "state" : "translated",
             "value" : "休息浮層會提示你喝點水，它會自動淡出，無需手動確認。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブレークオーバーレイは、画面から目をそらすためのヒントを示します。自動的にフェードアウトするため、確認する必要はありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중단 오버레이에는 화면에서 시선을 떼라는 힌트가 표시됩니다. 자동으로 페이드 아웃되며 확인이 필요하지 않습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superposition de pause affiche une indication pour détourner le regard de l'écran ; il disparaît automatiquement et ne nécessite aucune confirmation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Pausen-Overlay zeigt einen Hinweis an, den Blick vom Bildschirm abzuwenden. es wird automatisch ausgeblendet und bedarf keiner Bestätigung."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superposición de pausa muestra una pista para apartar la mirada de la pantalla; se desvanece automáticamente y no necesita confirmación."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sovrapposizione dell'interruzione mostra un suggerimento per distogliere lo sguardo dallo schermo; svanisce automaticamente e non necessita di conferma."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A sobreposição de intervalo mostra uma dica para desviar o olhar da tela; ele desaparece automaticamente e não precisa de confirmação."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наложение паузы показывает подсказку отвести взгляд от экрана; оно автоматически исчезает и не требует подтверждения."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يُظهر تراكب الفواصل تلميحًا للنظر بعيدًا عن الشاشة؛ يتلاشى تلقائيًا ولا يحتاج إلى تأكيد."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ara katmanı, ekrandan başka tarafa bakmanız gerektiğini gösteren bir ipucu gösteriyor; otomatik olarak kaybolur ve onay gerektirmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De break-overlay toont een hint om weg te kijken van het scherm; het vervaagt automatisch en heeft geen bevestiging nodig."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nakładka przerwy pokazuje wskazówkę, aby odwrócić wzrok od ekranu; zanika automatycznie i nie wymaga potwierdzenia."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lớp phủ ngắt hiển thị gợi ý rời mắt khỏi màn hình; nó tự động mờ đi và không cần xác nhận."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โอเวอร์เลย์ช่วงพักแสดงคำใบ้ให้มองออกไปจากหน้าจอ มันจะจางหายไปโดยอัตโนมัติและไม่จำเป็นต้องได้รับการยืนยัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hamparan jeda menunjukkan petunjuk untuk mengalihkan pandangan dari layar; itu menghilang secara otomatis dan tidak memerlukan konfirmasi."
+          }
         }
       }
     },
@@ -1732,6 +6142,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新間隔會出現在列表中，並標記為自訂間隔。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しい間隔がリストに表示され、カスタム間隔としてマークされます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 간격이 목록에 나타나고 사용자 정의 간격으로 표시됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le nouvel intervalle apparaît dans la liste et est marqué comme intervalle personnalisé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das neue Intervall wird in der Liste angezeigt und als benutzerdefiniertes Intervall markiert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El nuevo intervalo aparece en la lista y está marcado como intervalo personalizado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il nuovo intervallo viene visualizzato nell'elenco ed è contrassegnato come intervallo personalizzato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O novo intervalo aparece na lista e é marcado como intervalo personalizado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый интервал появится в списке и будет помечен как пользовательский интервал."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يظهر الفاصل الزمني الجديد في القائمة ويتم وضع علامة عليه كفاصل زمني مخصص."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni aralık listede görünür ve özel aralık olarak işaretlenir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het nieuwe interval verschijnt in de lijst en wordt gemarkeerd als een aangepast interval."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nowy interwał pojawi się na liście i zostanie oznaczony jako interwał niestandardowy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng thời gian mới xuất hiện trong danh sách và được đánh dấu là khoảng thời gian tùy chỉnh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลาใหม่จะปรากฏในรายการและทำเครื่องหมายเป็นช่วงเวลาแบบกำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval baru muncul dalam daftar dan ditandai sebagai interval khusus."
           }
         }
       }
@@ -1768,6 +6268,96 @@
             "state" : "translated",
             "value" : "提醒執行期間持續倒數，剩餘時間顯示在「狀態」區。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リマインダーは実行中継続的にカウントダウンし、ステータス領域に残り時間が表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알림은 실행되는 동안 지속적으로 카운트다운되며 상태 영역에 남은 시간이 표시됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le rappel compte à rebours en continu pendant son exécution et affiche le temps restant dans la zone État."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Erinnerung zählt während der Ausführung kontinuierlich herunter und zeigt die verbleibende Zeit im Statusbereich an."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El recordatorio cuenta atrás continuamente mientras se ejecuta y muestra el tiempo restante en el área Estado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il promemoria esegue un conto alla rovescia continuo mentre è in esecuzione e mostra il tempo rimanente nell'area Stato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O lembrete faz uma contagem regressiva contínua enquanto está em execução e mostra o tempo restante na área Status."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напоминание непрерывно ведет обратный отсчет во время работы и показывает оставшееся время в области состояния."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم التذكير بالعد التنازلي بشكل مستمر أثناء تشغيله ويعرض الوقت المتبقي في منطقة الحالة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatıcı çalışırken sürekli olarak geri sayar ve Durum alanında kalan süreyi gösterir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De herinnering telt continu af terwijl deze actief is en toont de resterende tijd in het statusgedeelte."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypomnienie odlicza w sposób ciągły podczas działania i wyświetla pozostały czas w obszarze Status."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lời nhắc đếm ngược liên tục trong khi nó đang chạy và hiển thị thời gian còn lại trong khu vực Trạng thái."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแจ้งเตือนจะนับถอยหลังอย่างต่อเนื่องในขณะที่กำลังทำงานและแสดงเวลาที่เหลืออยู่ในพื้นที่สถานะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengingat menghitung mundur terus-menerus saat sedang berjalan dan menunjukkan waktu yang tersisa di area Status."
+          }
         }
       }
     },
@@ -1803,6 +6393,96 @@
             "state" : "translated",
             "value" : "本手冊介紹喝水提醒功能的介面與基本操作：開啟與停止提醒、選擇喝水間隔，以及管理自訂間隔。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、Eye Care リマインダーのインターフェイスと基本操作 (リマインダーの開始と停止、休憩間隔の選択、カスタム間隔の管理) について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "본 설명서는 Eye Care 알림의 인터페이스와 기본 작업(알림 시작 및 중지, 휴식 간격 선택, 사용자 정의 간격 관리)을 다룹니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du rappel Eye Care : démarrage et arrêt du rappel, choix d'un intervalle de pause et gestion des intervalles personnalisés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Benutzeroberfläche und die Grundfunktionen der Eye Care-Erinnerung: Starten und Stoppen der Erinnerung, Auswahl eines Pausenintervalls und Verwaltung benutzerdefinierter Intervalle."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del recordatorio Eye Care: iniciar y detener el recordatorio, elegir un intervalo de descanso y administrar intervalos personalizados."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo manuale illustra l'interfaccia e le operazioni di base del promemoria Eye Care: avvio e arresto del promemoria, scelta di un intervallo di pausa e gestione degli intervalli personalizzati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual aborda a interface e as operações básicas do lembrete Eye Care: iniciar e parar o lembrete, escolher um intervalo de pausa e gerenciar intervalos personalizados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этом руководстве описаны интерфейс и основные операции напоминания «Уход за глазами»: запуск и остановка напоминания, выбор интервала перерыва и управление настраиваемыми интервалами."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يغطي هذا الدليل الواجهة والعمليات الأساسية لتذكير العناية بالعيون: بدء التذكير وإيقافه، واختيار فترة استراحة، وإدارة الفواصل الزمنية المخصصة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu kılavuz, Göz Bakımı hatırlatıcısının arayüzünü ve temel işlemlerini kapsar: hatırlatıcıyı başlatma ve durdurma, bir mola aralığı seçme ve özel aralıkları yönetme."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze handleiding behandelt de interface en de basisbewerkingen van de Eye Care-herinnering: het starten en stoppen van de herinnering, het kiezen van een pauze-interval en het beheren van aangepaste intervallen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niniejsza instrukcja opisuje interfejs i podstawowe operacje przypomnienia Eye Care: uruchamianie i zatrzymywanie przypomnienia, wybór interwału przerwy i zarządzanie niestandardowymi interwałami."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn này bao gồm giao diện và các thao tác cơ bản của lời nhắc Chăm sóc mắt: bắt đầu và dừng lời nhắc, chọn khoảng thời gian nghỉ và quản lý khoảng thời gian tùy chỉnh."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือนี้ครอบคลุมถึงอินเทอร์เฟซและการทำงานพื้นฐานของตัวเตือนการดูแลดวงตา: การเริ่มและการหยุดตัวเตือน การเลือกช่วงเวลาพัก และการจัดการช่วงเวลาที่กำหนดเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan ini mencakup antarmuka dan pengoperasian dasar pengingat Perawatan Mata: memulai dan menghentikan pengingat, memilih interval istirahat, dan mengelola interval khusus."
+          }
         }
       }
     },
@@ -1836,6 +6516,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "今日：%1$lld 次休息"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日: %1$lld が休憩します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘: %1$lld 휴식 시간"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aujourd'hui : %1$lld pauses"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute: %1$lld bricht ab"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoy: %1$lld descansos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi: %1$lld si rompe"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoje: %1$lld pausas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сегодня: %1$lld перерывов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اليوم: %1$lld استراحة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bugün: %1$lld tatil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vandaag: %1$lld pauzes"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dzisiaj: %1$lld przerw"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hôm nay: nghỉ %1$lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วันนี้: %1$lld หยุดทำงาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hari ini: %1$lld istirahat"
           }
         }
       }
@@ -1872,6 +6642,96 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーマニュアル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용설명서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel d'utilisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerhandbuch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual de usuario"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuale dell'utente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual do usuário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Руководство пользователя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل المستخدم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanım Kılavuzu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruikershandleiding"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrukcja obsługi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือการใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan Pengguna"
+          }
         }
       }
     },
@@ -1906,6 +6766,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "間隔到達後，桌面會出現一層全螢幕漸層提示，幾秒後自動淡出。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この間隔が経過すると、全画面のグラデーションがデスクトップ上に数秒間表示され、その後自動的にフェードアウトします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간격이 경과하면 바탕 화면 위에 전체 화면 그라데이션이 몇 초 동안 나타난 다음 저절로 사라집니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque l'intervalle est écoulé, un dégradé plein écran apparaît sur le bureau pendant quelques secondes, puis disparaît de lui-même."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn das Intervall abgelaufen ist, erscheint für einige Sekunden ein Vollbild-Verlauf über dem Desktop und wird dann von selbst ausgeblendet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando transcurre el intervalo, aparece un degradado de pantalla completa sobre el escritorio durante unos segundos y luego se desvanece por sí solo."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allo scadere dell'intervallo, sul desktop viene visualizzata una sfumatura a schermo intero per alcuni secondi, quindi si dissolve da sola."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quando o intervalo decorre, um gradiente de tela inteira aparece na área de trabalho por alguns segundos e depois desaparece sozinho."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По истечении интервала над рабочим столом на несколько секунд появляется полноэкранный градиент, а затем исчезает сам по себе."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عند انقضاء الفاصل الزمني، يظهر تدرج ملء الشاشة على سطح المكتب لبضع ثوان، ثم يتلاشى من تلقاء نفسه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aralık sona erdiğinde, masaüstünde birkaç saniye boyunca tam ekran bir degrade belirir ve ardından kendiliğinden kaybolur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wanneer het interval verstrijkt, verschijnt er een paar seconden lang een kleurovergang op volledig scherm op het bureaublad, die vervolgens vanzelf vervaagt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po upływie tego czasu na pulpicie pojawia się na kilka sekund pełnoekranowy gradient, po czym samoczynnie zanika."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khi khoảng thời gian trôi qua, dải chuyển màu toàn màn hình sẽ xuất hiện trên màn hình nền trong vài giây, sau đó tự mờ dần."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อช่วงเวลาดังกล่าวผ่านไป การไล่ระดับสีแบบเต็มหน้าจอจะปรากฏขึ้นบนเดสก์ท็อปเป็นเวลาสองสามวินาที จากนั้นจึงจางหายไปเอง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ketika interval berlalu, gradien layar penuh muncul di desktop selama beberapa detik, lalu menghilang dengan sendirinya."
           }
         }
       }
