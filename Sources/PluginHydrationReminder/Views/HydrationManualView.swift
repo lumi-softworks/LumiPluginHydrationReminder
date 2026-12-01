@@ -26,7 +26,6 @@ struct HydrationManualView: View {
             ManualSectionHeader(number: 2, title: L("Interface"))
             ManualBulletList(items: [
                 .init(L("Start / Stop: the control button in the popover header. It shows the next action, so it reads Stop while the reminder is running.")),
-                .init(L("Status: the reminder state, the time until the next break, and today's break count.")),
                 .init(L("Interval: a few common interval chips sit in the header; the remaining intervals are in the More menu.")),
                 .init(L("Notification warning: appears when notifications are disabled, with a link to System Settings.")),
                 .init(L("Settings page: under Reminder Intervals, the built-in intervals, the add-custom field, and the reset button.")),
@@ -43,7 +42,7 @@ struct HydrationManualView: View {
 
             ManualSectionHeader(number: 4, title: L("Reminder Behavior"))
             ManualBulletList(items: [
-                .init(L("The reminder counts down continuously while it is running and shows the remaining time in the Status area.")),
+                .init(L("The reminder counts down continuously while it is running.")),
                 .init(L("The break overlay shows a hint to drink some water; it fades out automatically and needs no confirmation.")),
                 .init(L("The break counter resets each day and records how many breaks have been taken today.")),
             ])
@@ -122,25 +121,6 @@ struct HydrationManualView: View {
                             .fill(theme.primary.opacity(0.12))
                     )
                     .foregroundStyle(theme.primary)
-                }
-
-                Divider()
-
-                // ② 状态区
-                VStack(alignment: .leading, spacing: 5) {
-                    Text(L("Status"))
-                        .font(.system(size: 9))
-                        .foregroundStyle(theme.textSecondary)
-
-                    HStack {
-                        Text(L("Next break: %lld mins", 12))
-                            .font(.system(size: 10))
-                            .foregroundStyle(theme.textPrimary)
-                        Spacer()
-                        Text(L("Today: %lld breaks", 3))
-                            .font(.system(size: 10))
-                            .foregroundStyle(theme.textSecondary)
-                    }
                 }
             }
         }
