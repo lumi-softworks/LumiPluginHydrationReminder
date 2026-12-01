@@ -272,7 +272,6 @@ extension HydrationReminderManager {
     static let pinnedIntervals: [IntervalOption] = [
         .hours(1),
         .hours(2),
-        .hours(3),
     ]
 
     /// 喝水提醒的默认间隔。
