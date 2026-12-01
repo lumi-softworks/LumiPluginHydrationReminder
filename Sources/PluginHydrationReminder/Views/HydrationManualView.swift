@@ -27,7 +27,7 @@ struct HydrationManualView: View {
             ManualBulletList(items: [
                 .init(L("Start / Stop: the control button in the popover header. It shows the next action, so it reads Stop while the reminder is running.")),
                 .init(L("Status: the reminder state, the time until the next break, and today's break count.")),
-                .init(L("Interval: a strip of interval buttons for choosing how often the reminder fires.")),
+                .init(L("Interval: a few common interval chips sit in the header; the remaining intervals are in the More menu.")),
                 .init(L("Notification warning: appears when notifications are disabled, with a link to System Settings.")),
                 .init(L("Settings page: under Reminder Intervals, the built-in intervals, the add-custom field, and the reset button.")),
             ])
@@ -36,7 +36,7 @@ struct HydrationManualView: View {
             ManualSectionHeader(number: 3, title: L("Basic Operations"))
             ManualStepList(items: [
                 .init(L("Open the menu-bar popover and click Start to begin the reminder.")),
-                .init(L("Pick an interval under Interval to change how often the reminder fires; the change takes effect immediately.")),
+                .init(L("Pick an interval from the header chips or the More menu to change how often the reminder fires; the change takes effect immediately.")),
                 .init(L("Click Stop to end the reminder and clear the countdown.")),
                 .init(L("When the interval elapses, a full-screen gradient appears over the desktop for a few seconds, then fades out on its own.")),
             ])
@@ -72,7 +72,7 @@ struct HydrationManualView: View {
     private var interfaceFigure: some View {
         ManualFigure(caption: L("Figure 1: Status-bar popover layout")) {
             VStack(alignment: .leading, spacing: 10) {
-                // ① 头部与控制按钮
+                // ① 头部、间隔 chip、overflow 下拉与控制按钮同一行
                 HStack(spacing: 8) {
                     Image(systemName: "drop.fill")
                         .font(.system(size: 12))
@@ -80,7 +80,35 @@ struct HydrationManualView: View {
                     Text(L("Hydration"))
                         .font(.system(size: 11, weight: .semibold))
                         .foregroundStyle(theme.textPrimary)
+
                     Spacer()
+
+                    ForEach([L("%lld hr", 1), L("%lld hr", 2), L("%lld hr", 3)], id: \.self) { title in
+                        Text(title)
+                            .font(.system(size: 9))
+                            .padding(.horizontal, 7)
+                            .padding(.vertical, 3)
+                            .background(
+                                RoundedRectangle(cornerRadius: 4)
+                                    .fill(theme.primary.opacity(0.12))
+                            )
+                            .foregroundStyle(theme.primary)
+                    }
+
+                    HStack(spacing: 3) {
+                        Text(L("More"))
+                        Image(systemName: "chevron.down")
+                            .font(.system(size: 7, weight: .semibold))
+                    }
+                    .font(.system(size: 9))
+                    .padding(.horizontal, 7)
+                    .padding(.vertical, 3)
+                    .background(
+                        RoundedRectangle(cornerRadius: 4)
+                            .fill(theme.primary.opacity(0.12))
+                    )
+                    .foregroundStyle(theme.primary)
+
                     HStack(spacing: 4) {
                         Image(systemName: "stop.fill")
                             .font(.system(size: 8))
@@ -112,29 +140,6 @@ struct HydrationManualView: View {
                         Text(L("Today: %lld breaks", 3))
                             .font(.system(size: 10))
                             .foregroundStyle(theme.textSecondary)
-                    }
-                }
-
-                Divider()
-
-                // ③ 间隔区
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(L("Interval"))
-                        .font(.system(size: 9))
-                        .foregroundStyle(theme.textSecondary)
-
-                    HStack(spacing: 5) {
-                        ForEach([L("%lld min", 10), L("%lld min", 30), L("%lld hr", 1)], id: \.self) { title in
-                            Text(title)
-                                .font(.system(size: 9))
-                                .padding(.horizontal, 7)
-                                .padding(.vertical, 3)
-                                .background(
-                                    RoundedRectangle(cornerRadius: 4)
-                                        .fill(theme.primary.opacity(0.12))
-                                )
-                                .foregroundStyle(theme.primary)
-                        }
                     }
                 }
             }

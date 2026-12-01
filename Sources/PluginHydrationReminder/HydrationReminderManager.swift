@@ -266,6 +266,15 @@ extension HydrationReminderManager {
         .hours(3),
     ]
 
+    /// 常驻标题右侧的常用间隔（保持 `commonIntervals` 内的既有顺序）。
+    ///
+    /// 其余预设档位与全部自定义档位收进最右侧的 overflow 下拉。
+    static let pinnedIntervals: [IntervalOption] = [
+        .hours(1),
+        .hours(2),
+        .hours(3),
+    ]
+
     /// 喝水提醒的默认间隔。
     ///
     /// 首次启动、移除当前选中项、恢复默认时都回退到该值；

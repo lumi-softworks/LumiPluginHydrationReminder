@@ -2369,131 +2369,6 @@
         }
       }
     },
-    "Interval: a strip of interval buttons for choosing how often the reminder fires." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interval: a strip of interval buttons for choosing how often the reminder fires."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "间隔：一排间隔按钮，用于选择提醒的触发频率。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "間隔：一排間隔按鈕，用於選擇提醒的觸發頻率。"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "間隔：一排間隔按鈕，用於選擇提醒的觸發頻率。"
-          }
-        },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "間隔：一排間隔按鈕，用於選擇提醒的觸發頻率。"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "間隔: リマインダーを起動する頻度を選択するための間隔ボタンのストリップ。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "간격: 알림이 실행되는 빈도를 선택하기 위한 간격 버튼 스트립입니다."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intervalle : une bande de boutons d'intervalle permettant de choisir la fréquence à laquelle le rappel se déclenche."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intervall: Eine Reihe von Intervallschaltflächen zur Auswahl, wie oft die Erinnerung ausgelöst wird."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intervalo: una franja de botones de intervalo para elegir con qué frecuencia se activa el recordatorio."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intervallo: una serie di pulsanti di intervallo per scegliere la frequenza con cui viene attivato il promemoria."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intervalo: uma faixa de botões de intervalo para escolher a frequência com que o lembrete é acionado."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Интервал: полоса кнопок интервала для выбора частоты срабатывания напоминания."
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الفاصل الزمني: شريط من أزرار الفاصل الزمني لاختيار عدد مرات تشغيل التذكير."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aralık: hatırlatıcının ne sıklıkta tetikleneceğini seçmek için aralık düğmeleri şeridi."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interval: een reeks intervalknoppen waarmee u kunt kiezen hoe vaak de herinnering wordt geactiveerd."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interwał: pasek przycisków interwałów umożliwiających wybór częstotliwości uruchamiania przypomnienia."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khoảng thời gian: một dải các nút khoảng thời gian để chọn tần suất kích hoạt lời nhắc."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ช่วงเวลา: แถบปุ่มช่วงเวลาสำหรับเลือกความถี่ในการเตือนความจำ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interval: serangkaian tombol interval untuk memilih seberapa sering pengingat diaktifkan."
-          }
-        }
-      }
-    },
     "Manage your custom reminder intervals. Click the delete button to remove custom intervals." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3862,131 +3737,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ikhtisar"
-          }
-        }
-      }
-    },
-    "Pick an interval under Interval to change how often the reminder fires; the change takes effect immediately." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pick an interval under Interval to change how often the reminder fires; the change takes effect immediately."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在「间隔」区选择间隔以改变提醒频率，修改会立即生效。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在「間隔」區選擇間隔以改變提醒頻率，修改會立即生效。"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在「間隔」區選擇間隔以改變提醒頻率，修改會立即生效。"
-          }
-        },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在「間隔」區選擇間隔以改變提醒頻率，修改會立即生效。"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "[間隔] で間隔を選択し、リマインダーを起動する頻度を変更します。変更はすぐに有効になります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "알림이 실행되는 빈도를 변경하려면 간격 아래에서 간격을 선택하세요. 변경 사항은 즉시 적용됩니다."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez un intervalle sous Intervalle pour modifier la fréquence à laquelle le rappel se déclenche ; le changement prend effet immédiatement."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie unter „Intervall“ ein Intervall aus, um zu ändern, wie oft die Erinnerung ausgelöst wird. Die Änderung wird sofort wirksam."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elija un intervalo en Intervalo para cambiar la frecuencia con la que se activa el recordatorio; el cambio entra en vigor inmediatamente."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli un intervallo in Intervallo per modificare la frequenza con cui viene attivato il promemoria; la modifica ha effetto immediato."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escolha um intervalo em Intervalo para alterar a frequência com que o lembrete é acionado; a alteração entra em vigor imediatamente."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите интервал в разделе «Интервал», чтобы изменить частоту срабатывания напоминания; изменение вступает в силу немедленно."
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اختر فاصلًا زمنيًا ضمن الفاصل الزمني لتغيير عدد مرات تشغيل التذكير؛ يسري التغيير على الفور."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hatırlatıcının ne sıklıkta tetikleneceğini değiştirmek için Aralık altında bir aralık seçin; değişiklik hemen yürürlüğe girer."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kies een interval onder Interval om te wijzigen hoe vaak de herinnering wordt geactiveerd; de wijziging wordt onmiddellijk van kracht."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz interwał w obszarze Interwał, aby zmienić częstotliwość uruchamiania przypomnienia; zmiana staje się skuteczna natychmiast."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một khoảng thời gian trong Khoảng thời gian để thay đổi tần suất lời nhắc kích hoạt; the change takes effect immediately."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกช่วงเวลาภายใต้ Interval เพื่อเปลี่ยนความถี่ในการเตือนความจำ การเปลี่ยนแปลงจะมีผลทันที"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih interval di bawah Interval untuk mengubah seberapa sering pengingat diaktifkan; perubahan tersebut akan segera berlaku."
           }
         }
       }
@@ -6856,6 +6606,381 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ketika interval berlalu, gradien layar penuh muncul di desktop selama beberapa detik, lalu menghilang dengan sendirinya."
+          }
+        }
+      }
+    },
+    "More" : {
+      "comment" : "Label for the overflow menu holding additional duration options",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更多"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 보기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mais"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزيد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha fazla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Więcej"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thêm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มเติม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lainnya"
+          }
+        }
+      }
+    },
+    "Interval: a few common interval chips sit in the header; the remaining intervals are in the More menu." : {
+      "comment" : "",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval: a few common interval chips sit in the header; the remaining intervals are in the More menu."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "间隔：常用间隔以 chip 显示在标题右侧；其余间隔收进 More 下拉。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔：常用間隔以 chip 顯示在標題右側；其餘間隔收進 More 下拉。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔：常用間隔以 chip 顯示在標題右側；其餘間隔收進 More 下拉。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔：常用間隔以 chip 顯示在標題右側；其餘間隔收進 More 下拉。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "間隔: よく使う間隔はヘッダーのチップとして表示され、その他の間隔は More メニューに格納されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간격: 자주 쓰는 간격은 헤더 칩으로 표시되고, 나머지 간격은 More 메뉴에 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalle : quelques intervalles courants sont en chips dans l'en-tête ; les autres sont dans le menu More."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervall: häufige Intervalle liegen als Chips im Kopfbereich; die restlichen befinden sich im Menü More."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo: algunos intervalos frecuentes aparecen como chips en la cabecera; el resto está en el menú More."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervallo: alcuni intervalli comuni sono chip nell'intestazione; gli altri sono nel menu More."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervalo: alguns intervalos comuns aparecem como chips no cabeçalho; o resto fica no menu More."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интервал: частые варианты — чипы в шапке; остальные — в меню More."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفاصل: بعض الفواصل الشائعة كشرائح في الرأس؛ والباقي في قائمة More."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aralık: sık kullanılanlar başlıkta çip olarak; diğerleri More menüsündedir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval: veelgebruikte staan als chips in de kop; de overige staan in het menu More."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interwał: częste wybory jako chipsy w nagłówku; pozostałe są w menu More."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoảng lặp: một vài khoảng hay dùng dạng chip ở đầu; các khoảng còn lại nằm trong menu More."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเวลา: ช่วงเวลาที่ใช้บ่อยแสดงเป็นชิปในหัวข้อ; ช่วงอื่นๆ อยู่ในเมนู More"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interval: beberapa interval umum tampil sebagai chip di header; sisanya ada di menu More."
+          }
+        }
+      }
+    },
+    "Pick an interval from the header chips or the More menu to change how often the reminder fires; the change takes effect immediately." : {
+      "comment" : "",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick an interval from the header chips or the More menu to change how often the reminder fires; the change takes effect immediately."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从标题 chip 或 More 下拉中选择间隔，即可调整提醒频率；改动立即生效。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "從標題 chip 或 More 下拉中選擇間隔，即可調整提醒頻率；改動立即生效。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "從標題 chip 或 More 下拉中選擇間隔，即可調整提醒頻率；改動立即生效。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "從標題 chip 或 More 下拉中選擇間隔，即可調整提醒頻率；改動立即生效。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘッダーのチップまたは More メニューから間隔を選んでリマインダーの頻度を変更します。変更はすぐに反映されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "헤더 칩 또는 More 메뉴에서 간격을 선택해 알림 빈도를 변경하세요. 변경 사항이 즉시 적용됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un intervalle dans les chips de l'en-tête ou le menu More pour changer la fréquence du rappel ; le changement prend effet immédiatement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie ein Intervall aus den Kopf-Chips oder dem More-Menü, um die Erinnerungshäufigkeit zu ändern; die Änderung wirkt sofort."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige un intervalo de los chips de la cabecera o del menú More para cambiar la frecuencia del recordatorio; el cambio surte efecto de inmediato."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un intervallo dai chip dell'intestazione o dal menu More per cambiare la frequenza del promemoria; la modifica ha effetto immediato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha um intervalo nos chips do cabeçalho ou no menu More para alterar a frequência do lembrete; a alteração vale na hora."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите интервал из чипов в шапке или меню More, чтобы изменить частоту напоминаний; изменение применяется сразу."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر فاصلة من شرائح الرأس أو قائمة More لتغيير تكرار التذكير؛ يسري التغيير فورًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlıktaki çip veya More menüsünden bir aralık seçerek hatırlatma sıklığını değiştirin; değişiklik hemen uygulanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een interval uit de chips in de kop of het More-menu om de herinneringsfrequentie te wijzigen; de wijziging is direct van kracht."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz interwał z chipów w nagłówku lub menu More, aby zmienić częstotliwość przypomnień; zmiana obowiązuje natychmiast."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn khoảng lặp từ chip ở đầu hoặc menu More để đổi tần suất nhắc nhở; thay đổi áp dụng ngay."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกช่วงเวลาจากชิปในหัวข้อหรือเมนู More เพื่อปรับความถี่การแจ้งเตือน; การเปลี่ยนแปลงมีผลทันที"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih interval dari chip header atau menu More untuk mengubah frekuensi pengingat; perubahan langsung berlaku."
           }
         }
       }

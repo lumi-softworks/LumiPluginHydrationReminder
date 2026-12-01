@@ -3,18 +3,28 @@ import SwiftUI
 public struct HydrationReminderPopupView: View {
     @ObservedObject private var manager = HydrationReminderManager.shared
 
-    public init() {}
+    let prefix: String
+
+    public init(prefix: String) {
+        self.prefix = prefix
+    }
 
     public var body: some View {
         VStack(spacing: 0) {
-            HStack {
+            // Header、间隔选择器与开始按钮同一行：左侧插件名，右侧常用 chip、
+            // overflow 下拉与开始按钮；不再单列「间隔」小标题。
+            HStack(spacing: 4) {
                 Image(systemName: "drop.fill")
                     .font(.system(size: 11))
                     .foregroundColor(.blue)
                 Text("Hydration", tableName: "HydrationReminder", bundle: .module)
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundColor(.primary)
+
                 Spacer()
+
+                HydrationIntervalPicker(prefix: prefix)
+
                 HydrationReminderControls()
             }
             .padding(.horizontal, 12)
@@ -28,15 +38,6 @@ public struct HydrationReminderPopupView: View {
                     .padding(.horizontal, 12)
                     .padding(.top, 4)
                 HydrationReminderStatusInfo()
-            }
-            Divider().padding(.horizontal, 12).padding(.vertical, 4)
-            VStack(alignment: .leading, spacing: 4) {
-                Text("Interval", tableName: "HydrationReminder", bundle: .module)
-                    .font(.system(size: 9))
-                    .foregroundColor(.secondary)
-                    .padding(.horizontal, 12)
-                    .padding(.top, 4)
-                HydrationIntervalPicker()
             }
         }
         .padding(.bottom, 8)

@@ -94,7 +94,7 @@ public final class PluginHydrationReminder: SuperPlugin {
             order: order,
             ownerPluginID: id
         ) {
-            HydrationReminderPopupView()
+            HydrationReminderPopupView(prefix: self.id)
         })
     }
 
