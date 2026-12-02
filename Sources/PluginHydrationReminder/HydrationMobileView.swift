@@ -12,15 +12,20 @@ struct HydrationMobileView: View {
     private static let stopTitle = String(localized: "Stop", table: "HydrationReminder", bundle: .module)
 
     var body: some View {
-        // 撑满可见高度：间隔选项按宽度换行完整展示，
-        // 主操作按钮落到页面底部，拇指可达且不留大片空区。
         VStack(alignment: .leading, spacing: 16) {
             statusCard
             intervalSection
-            Spacer(minLength: 24)
-            actionButton
+
+            Spacer(minLength: 32)
+
+            HStack {
+                Spacer()
+                actionButton
+                Spacer()
+            }
+
+            Spacer(minLength: 32)
         }
-        .containerRelativeFrame(.vertical)
         .accessibilityIdentifier("\(accessibilityIdentifierPrefix).mobile")
     }
 
@@ -71,15 +76,15 @@ struct HydrationMobileView: View {
                 manager.start()
             }
         } label: {
-            Label(
-                manager.isActive ? Self.stopTitle : Self.startTitle,
-                systemImage: manager.isActive ? "stop.fill" : "play.fill"
-            )
-            .frame(maxWidth: .infinity)
+            Image(systemName: manager.isActive ? "stop.fill" : "play.fill")
+                .font(.title.weight(.semibold))
+                .foregroundStyle(.white)
+                .frame(width: 80, height: 80)
+                .background(manager.isActive ? Color.red : tint, in: Circle())
+                .shadow(color: (manager.isActive ? Color.red : tint).opacity(0.35), radius: 8, y: 4)
         }
-        .buttonStyle(.borderedProminent)
-        .controlSize(.large)
-        .tint(manager.isActive ? .red : tint)
+        .buttonStyle(.plain)
+        .accessibilityLabel(manager.isActive ? Self.stopTitle : Self.startTitle)
         .accessibilityIdentifier("\(accessibilityIdentifierPrefix).mobile.toggle")
     }
 
