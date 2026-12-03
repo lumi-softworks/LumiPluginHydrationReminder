@@ -1,5 +1,10 @@
 import KitReminder
 import SwiftUI
+#if os(macOS)
+import AppKit
+#elseif os(iOS)
+import UIKit
+#endif
 
 /// 喝水提醒的全屏遮罩。
 ///
@@ -48,6 +53,8 @@ private struct HydrationGradientView: View {
             )
             .ignoresSafeArea()
             VStack(spacing: 20) {
+                HostAppLogoView()
+
                 Image(systemName: "drop.fill")
                     .font(.system(size: 80))
                     .foregroundColor(.blue)
@@ -66,4 +73,65 @@ private struct HydrationGradientView: View {
         }
         .onAppear { isAnimating = true }
     }
+}
+
+/// 宿主 App 图标（App logo）。
+///
+/// 共享包不内置品牌素材，直接读取当前宿主的 App 图标，
+/// 因此 Wakey、Lumi 等宿主无需额外配置就能显示各自的 logo。
+private struct HostAppLogoView: View {
+    private let size: CGFloat = 76
+
+    var body: some View {
+        #if os(macOS)
+        Image(nsImage: NSApplication.shared.applicationIconImage)
+            .resizable()
+            .scaledToFit()
+            .frame(width: size, height: size)
+            .shadow(color: .black.opacity(0.18), radius: 10, y: 4)
+            .accessibilityHidden(true)
+        #elseif os(iOS)
+        if let icon = Self.bundleAppIcon {
+            Image(uiImage: icon)
+                .resizable()
+                .scaledToFit()
+                .frame(width: size, height: size)
+                .clipShape(RoundedRectangle(cornerRadius: size * 0.22, style: .continuous))
+                .shadow(color: .black.opacity(0.18), radius: 10, y: 4)
+                .accessibilityHidden(true)
+        }
+        #endif
+    }
+
+    #if os(iOS)
+    /// 与设置页头部一致：从主 App 的图标配置读取当前图标，
+    /// 而不是把 AppIcon.appiconset 当普通图片资源读取。
+    @MainActor
+    private static var bundleAppIcon: UIImage? {
+        let info = Bundle.main.infoDictionary ?? [:]
+        let iconsKey = UIDevice.current.userInterfaceIdiom == .pad
+            ? "CFBundleIcons~ipad"
+            : "CFBundleIcons"
+        let icons = (info[iconsKey] as? [String: Any]) ?? (info["CFBundleIcons"] as? [String: Any])
+
+        if let alternateName = UIApplication.shared.alternateIconName,
+           let alternateIcons = icons?["CFBundleAlternateIcons"] as? [String: [String: Any]],
+           let alternateIcon = alternateIcons[alternateName],
+           let image = loadImage(from: alternateIcon) {
+            return image
+        }
+
+        guard let primaryIcon = icons?["CFBundlePrimaryIcon"] as? [String: Any] else {
+            return nil
+        }
+        return loadImage(from: primaryIcon)
+    }
+
+    private static func loadImage(from icon: [String: Any]) -> UIImage? {
+        guard let iconFiles = icon["CFBundleIconFiles"] as? [String] else {
+            return nil
+        }
+        return iconFiles.lazy.compactMap { UIImage(named: $0) }.first
+    }
+    #endif
 }
