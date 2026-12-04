@@ -17,6 +17,8 @@ public struct HydrationReminderPopupView: View {
                 Image(systemName: "drop.fill")
                     .font(.system(size: 11))
                     .foregroundColor(.blue)
+                    // 固定图标槽位：三个提醒行的图标宽度不同，否则标题起点错位。
+                    .frame(width: 16, alignment: .center)
                 Text("Hydration", tableName: "HydrationReminder", bundle: .module)
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundColor(.primary)
